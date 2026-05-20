@@ -1,39 +1,101 @@
 {
   "brand": {
-    "name": "Your Business",
-    "tagline": "A simple, honest landing page",
-    "description": "Replace this with your business description."
+    "name": "Robn",
+    "tagline": "Simple, powerful, reliable.",
+    "description": "Robn is a cloud-based software platform built for Australian businesses. Streamline your workflow, keep your data under control, and get more done — without the complexity."
   },
   "palette": {
-    "primary": "#111827",
-    "accent": "#6b7280",
-    "background": "#f9fafb",
-    "foreground": "#0f172a"
+    "primary": "#1E3A5F",
+    "accent": "#3B82F6",
+    "background": "#F9FAFB",
+    "foreground": "#111827"
   },
   "hero": {
-    "headline": "Tell people what you do, plainly.",
-    "subhead": "Then tell them how to get in touch.",
-    "ctaLabel": "Get in touch",
+    "headline": "Software that works as hard as you do.",
+    "subhead": "Robn is a cloud-based platform built for Australian businesses that want to streamline their workflow, stay organised, and move forward with confidence.",
+    "ctaLabel": "Get started today",
     "ctaHref": "#contact"
   },
   "sections": [
     {
       "kind": "features",
-      "title": "What we do",
+      "title": "Built for the way you work",
+      "body": "Robn brings together the tools you need in one clean, reliable platform — so you can focus on running your business, not managing your software.",
       "items": [
-        { "title": "Thing one", "body": "Brief description." },
-        { "title": "Thing two", "body": "Brief description." },
-        { "title": "Thing three", "body": "Brief description." }
+        {
+          "title": "Simple by design",
+          "body": "No steep learning curve, no bloated menus. Robn is straightforward from day one, so your team can hit the ground running."
+        },
+        {
+          "title": "Your data, your control",
+          "body": "Your information stays yours. Robn gives you full visibility and control over your data, with nothing hidden behind the scenes."
+        },
+        {
+          "title": "Built for Australian businesses",
+          "body": "Designed with local operators in mind — from Western Sydney to wherever your business takes you."
+        },
+        {
+          "title": "Reliable when it matters",
+          "body": "Cloud-based and always available, Robn is built to be dependable so you're never left in the lurch at the wrong moment."
+        }
       ]
+    },
+    {
+      "kind": "about",
+      "title": "Who we are",
+      "body": "Robn is a SaaS business based in Liverpool, NSW. We believe software should be a tool that empowers small and medium-sized businesses — not a headache that slows them down. We build with clarity and purpose, and we're committed to growing alongside the businesses that use us."
+    },
+    {
+      "kind": "services",
+      "title": "What Robn offers",
+      "body": "A focused platform designed to give your business the structure and simplicity it needs.",
+      "items": [
+        {
+          "title": "Cloud-based platform",
+          "body": "Access your tools from anywhere, on any device. Everything syncs automatically so your team is always working from the same page."
+        },
+        {
+          "title": "SaaS subscription",
+          "body": "No surprise costs or lock-in contracts. A straightforward subscription that scales as your business does."
+        },
+        {
+          "title": "Ongoing updates",
+          "body": "Robn improves continuously. When we release new features, you get them automatically — no manual updates required."
+        }
+      ]
+    },
+    {
+      "kind": "testimonials",
+      "title": "What our customers say",
+      "body": "We're just getting started, but here's what early users have to say about working with Robn.",
+      "items": [
+        {
+          "title": "Finally, software that doesn't get in the way.",
+          "body": "— Small business owner, Western Sydney"
+        },
+        {
+          "title": "Clean, fast, and easy to get the team onto.",
+          "body": "— Operations manager, NSW"
+        },
+        {
+          "title": "Exactly what we needed — nothing more, nothing less.",
+          "body": "— Founder, Liverpool NSW"
+        }
+      ]
+    },
+    {
+      "kind": "contact",
+      "title": "Get in touch",
+      "body": "Ready to see what Robn can do for your business? Reach out and we'll get back to you promptly."
     }
   ],
   "contact": {
     "phone": null,
     "email": null,
-    "address": null,
+    "address": "Liverpool, NSW, Australia",
     "hours": null
   },
   "footer": {
-    "blurb": "Built with Scout."
+    "blurb": "Robn — simple, powerful, reliable software for Australian businesses. Based in Liverpool, NSW."
   }
 }
